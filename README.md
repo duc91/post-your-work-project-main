@@ -18,7 +18,7 @@ Contributions are welcome, please reach out to the owner of the project.
 
 ## Credits
 
-This repo was forked from https://github.com/udacity/post-your-work-project. 
+This repo was forked from https://github.com/udacity/post-your-work-project, a repo template for the udacity course "Introduction to Version Control". 
 
 ## Date created
 
